@@ -1,2 +1,2 @@
 asyncio
-semantic-kernel==0.9.5b1
+semantic-kernel==1.39.3
